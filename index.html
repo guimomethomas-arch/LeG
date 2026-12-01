@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f172a">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Résumé du matin</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #0f172a; color: #e2e8f0; display: flex; flex-direction: column; align-items: center;
+    padding: 28px 20px 40px;
+  }
+  h1 { font-size: 1.35rem; margin: 8px 0 4px; font-weight: 650; }
+  #date { color: #94a3b8; font-size: .95rem; margin-bottom: 28px; text-align: center; }
+  #play {
+    width: 190px; height: 190px; border-radius: 50%; border: none; cursor: pointer;
+    background: #2563eb; color: white; font-size: 1.15rem; font-weight: 650;
+    box-shadow: 0 10px 30px rgba(37,99,235,.35); display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 8px; -webkit-tap-highlight-color: transparent;
+  }
+  #play:active { transform: scale(.97); }
+  #play.playing { background: #dc2626; box-shadow: 0 10px 30px rgba(220,38,38,.35); }
+  #play svg { width: 54px; height: 54px; fill: currentColor; }
+  .row { display: flex; gap: 10px; margin-top: 22px; align-items: center; color: #94a3b8; font-size: .9rem; }
+  .row button {
+    background: #1e293b; color: #e2e8f0; border: 1px solid #334155; border-radius: 10px;
+    padding: 8px 14px; font-size: .9rem;
+  }
+  #status { margin-top: 18px; min-height: 1.3em; color: #94a3b8; font-size: .9rem; text-align: center; }
+  #texte {
+    margin-top: 26px; max-width: 640px; width: 100%; line-height: 1.55; font-size: 1rem;
+    color: #cbd5e1; white-space: pre-wrap; background: #111c33; border-radius: 14px; padding: 18px;
+    border: 1px solid #1e293b;
+  }
+  .phrase.active { background: #1d4ed8; color: #fff; border-radius: 4px; }
+  details { margin-top: 26px; max-width: 640px; width: 100%; color: #94a3b8; font-size: .9rem; }
+  summary { cursor: pointer; }
+</style>
+</head>
+<body>
+  <h1>Résumé du matin</h1>
+  <div id="date">Chargement…</div>
+
+  <button id="play" aria-label="Écouter le résumé">
+    <svg viewBox="0 0 24 24" id="icon"><path d="M8 5v14l11-7z"/></svg>
+    <span id="label">Écouter</span>
+  </button>
+
+  <div class="row">
+    Vitesse
+    <button data-rate="0.9">Lente</button>
+    <button data-rate="1">Normale</button>
+    <button data-rate="1.15">Rapide</button>
+  </div>
+
+  <div id="status"></div>
+  <div id="texte"></div>
+
+  <details>
+    <summary>Lancer automatiquement chaque matin</summary>
+    <p>Sur Samsung : <b>Paramètres → Modes et routines → Routines → +</b>.
+    « Si » : <b>Heure</b> 7 h 05. « Alors » : <b>Ouvrir une app ou effectuer une action → Chrome</b>,
+    puis touche le bouton Écouter. Le plus simple reste de garder l'icône sur l'écran d'accueil
+    (menu ⋮ de Chrome → <b>Ajouter à l'écran d'accueil</b>).</p>
+  </details>
+
+<script>
+const BASE = "https://raw.githubusercontent.com/guimomethomas-arch/LeG/main/";
+const params = new URLSearchParams(location.search);
+const fichier = (params.get("f") || "resume").replace(/[^a-z0-9_-]/gi, "");
+let phrases = [], index = 0, enLecture = false, voix = null;
+let vitesse = 1;
+try { vitesse = parseFloat(localStorage.getItem("vitesse")) || 1; } catch (e) {}
+
+const $ = id => document.getElementById(id);
+
+function choisirVoix() {
+  const toutes = speechSynthesis.getVoices();
+  voix = toutes.find(v => v.lang === "fr-FR" && /google/i.test(v.name))
+      || toutes.find(v => v.lang === "fr-FR")
+      || toutes.find(v => v.lang && v.lang.startsWith("fr")) || null;
+}
+if ("speechSynthesis" in window) {
+  choisirVoix();
+  speechSynthesis.onvoiceschanged = choisirVoix;
+}
+
+function dateLisible(iso) {
+  const d = new Date(iso + "T12:00:00");
+  if (isNaN(d)) return iso;
+  return d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+}
+
+async function charger() {
+  const t = Date.now();
+  try {
+    const [rd, rr] = await Promise.all([
+      fetch(BASE + "date.txt?t=" + t, { cache: "no-store" }),
+      fetch(BASE + fichier + ".txt?t=" + t, { cache: "no-store" })
+    ]);
+    if (!rr.ok) throw new Error("HTTP " + rr.status);
+    const date = (await rd.text()).trim();
+    const texte = (await rr.text()).trim();
+    const aujourdhui = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Paris" });
+    $("date").textContent = "Résumé du " + dateLisible(date.slice(0, 10)) +
+      (date.slice(0, 10) === aujourdhui ? "" : " (pas encore celui d'aujourd'hui)");
+    phrases = texte.replace(/\s+\n/g, "\n").match(/[^.!?…\n]+[.!?…]*[\s»"]*|\n+/g)
+      .map(s => s.trim()).filter(Boolean);
+    $("texte").innerHTML = phrases.map((p, i) =>
+      `<span class="phrase" id="p${i}">${p.replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))}</span>`
+    ).join(" ");
+  } catch (e) {
+    $("date").textContent = "Impossible de charger le résumé.";
+    $("status").textContent = "Vérifie la connexion internet puis recharge la page.";
+  }
+}
+
+function surligner(i) {
+  document.querySelectorAll(".phrase.active").forEach(el => el.classList.remove("active"));
+  const el = $("p" + i);
+  if (el) { el.classList.add("active"); el.scrollIntoView({ block: "center", behavior: "smooth" }); }
+}
+
+function lireSuivante() {
+  if (!enLecture) return;
+  if (index >= phrases.length) { arreter(true); return; }
+  const u = new SpeechSynthesisUtterance(phrases[index]);
+  u.lang = "fr-FR"; u.rate = vitesse; if (voix) u.voice = voix;
+  surligner(index);
+  u.onend = () => { index++; lireSuivante(); };
+  u.onerror = e => { if (e.error !== "interrupted" && e.error !== "canceled") { index++; lireSuivante(); } };
+  speechSynthesis.speak(u);
+}
+
+function majBouton() {
+  $("play").classList.toggle("playing", enLecture);
+  $("label").textContent = enLecture ? "Arrêter" : (index > 0 && index < phrases.length ? "Reprendre" : "Écouter");
+  $("icon").innerHTML = enLecture ? '<path d="M6 6h12v12H6z"/>' : '<path d="M8 5v14l11-7z"/>';
+}
+
+function arreter(fini) {
+  enLecture = false;
+  speechSynthesis.cancel();
+  if (fini) { index = 0; surligner(-1); $("status").textContent = "Lecture terminée."; }
+  majBouton();
+}
+
+$("play").addEventListener("click", () => {
+  if (!("speechSynthesis" in window)) {
+    $("status").textContent = "La lecture vocale n'est pas disponible dans ce navigateur. Ouvre la page avec Chrome.";
+    return;
+  }
+  if (!phrases.length) return;
+  if (enLecture) { arreter(false); return; }
+  enLecture = true; $("status").textContent = ""; majBouton();
+  speechSynthesis.cancel();
+  lireSuivante();
+});
+
+document.querySelectorAll("[data-rate]").forEach(b => b.addEventListener("click", () => {
+  vitesse = parseFloat(b.dataset.rate);
+  try { localStorage.setItem("vitesse", vitesse); } catch (e) {}
+  $("status").textContent = "Vitesse : " + b.textContent.toLowerCase();
+}));
+
+charger();
+</script>
+</body>
+</html>
