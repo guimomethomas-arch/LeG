@@ -1,25 +1,23 @@
-Bonjour Raphaël, nous sommes le jeudi 10 décembre 2026.
+Bonjour Raphaël, nous sommes le vendredi 11 décembre 2026.
 
-La météo d'abord. Changement de décor à Dijon : fini le froid sec, place à la douceur et à la pluie. Le ciel sera couvert avec des pluies faibles, surtout l'après-midi, et les températures monteront entre 5 et 10 degrés. Le vent d'ouest soufflera assez fort, avec des rafales autour de 50 kilomètres heure.
+La météo d'abord. À Dijon, la douceur se maintient : entre 8 et 10 degrés aujourd'hui. Le ciel, d'abord dégagé, se couvrira au fil de la journée, avec un peu de bruine en fin d'après-midi. Le vent de nord-ouest soufflera modérément, avec des rafales autour de 35 kilomètres heure.
 
-En France, le gouvernement Lecornu joue sa survie. Les deux motions de censure de la gauche contre le budget de la Sécurité sociale seront votées demain matin à l'Assemblée. Le Rassemblement national a annoncé qu'il ne les voterait pas, mais il prépare sa propre motion pour obtenir des concessions sur les retraités, qui en fait une ligne rouge. Sébastien Lecornu a appelé les députés à ne pas précipiter le pays dans le ravin et dans l'incertitude.
+En France, c'est le jour de vérité pour le gouvernement Lecornu. Les deux motions de censure de la gauche contre le budget de la Sécurité sociale sont débattues ce matin à 9 heures. Mais le Rassemblement national a annoncé qu'il ne les voterait pas, après avoir obtenu l'indexation des pensions de retraite : le gouvernement devrait donc tenir. Le RN met toutefois la pression sur le budget de l'État, en exigeant le retrait du plafonnement de l'abattement fiscal des retraités. Et le Premier ministre pourrait dégainer un nouveau 49.3 dès aujourd'hui. Par ailleurs, à son procès à Paris, Vincent Bolloré a nié avoir corrompu le président togolais.
 
-À l'international, la Fed a tenu bon face à Donald Trump, qui réclamait une baisse des taux : elle les a au contraire relevés. Volodymyr Zelensky s'indigne de ne pas être invité au sommet du G20 à Miami, et demande qui est le patron, Trump ou Poutine.
+À l'international, le Parlement israélien devait approuver le gouvernement de Gadi Eisenkot, ce qui mettrait fin à l'ère Netanyahu. Aux États-Unis, la Chambre des représentants a voté le financement de l'administration jusqu'en mars ; le Sénat doit suivre avant ce soir pour éviter une paralysie. Et l'Union européenne s'est accordée sur la création de l'euro numérique.
 
-Place aux marchés, et d'abord à la Fed. Comme prévu, elle a relevé ses taux d'un quart de point, à l'unanimité, dans une fourchette de 4 à 4,25 pour cent. La surprise vient des projections : ses membres envisagent deux nouvelles hausses en 2027. Son président, Kevin Warsh, a toutefois rassuré en estimant que l'inflation n'était pas hors de contrôle. Résultat, les taux longs ont baissé, et le dix ans américain est repassé sous les 5 pour cent.
+Place aux marchés, avec une journée noire hier. L'inflation américaine est sortie conforme aux attentes, à 3,7 pour cent sur un an. Mais les marchés ont pris peur après les projections de la Fed, qui annoncent deux hausses de taux en 2027. Puis la société Nscale a mis en pause un grand projet de centre de données pour l'intelligence artificielle, faute de financement.
 
-Hier, Paris avait anticipé : le CAC 40 a gagné 0,8 pour cent, à 8 376 points. Safran a pris plus de 3 et demi pour cent. Mais Nexans a plongé de 20 pour cent après l'annonce du rachat du mexicain Viakable pour 4,4 milliards de dollars.
+Résultat, Wall Street a plongé d'environ 3 pour cent. Le Dow Jones a chuté de plus de 1 500 points, soit 3,1 pour cent, à 49 149 points, repassant sous la barre des 50 mille. Le S&P 500 a perdu 2,9 pour cent, à 7 047 points, et le Nasdaq 3 pour cent, à 23 334 points. Nvidia a reculé de 5 et demi pour cent. Donald Trump accuse la Fed de tuer le marché.
 
-À Wall Street, la séance a été agitée mais s'est terminée à l'équilibre : le S&P 500 a fini stable à 7 258 points, comme le Dow Jones à 50 735 points. Les valeurs technologiques ont un peu progressé.
+Paris avait déjà souffert : le CAC 40 a perdu 1,4 pour cent, à 8 261 points. L'action M6 s'est envolée à l'ouverture sur des informations de fusion avec TF1, avant de revenir à l'équilibre.
 
-Après la clôture, deux bonnes nouvelles pour l'intelligence artificielle. Broadcom a publié un chiffre d'affaires en hausse de 97 pour cent sur un an et relevé ses prévisions : l'action gagne environ 3 pour cent après la séance. Et Nvidia a enfin déposé son rapport trimestriel retardé.
+En Asie ce matin, c'est la débâcle : Tokyo et Séoul chutent de 3 à 4 et demi pour cent, Taïwan de près de 5 pour cent. Les contrats à terme européens sont aussi orientés en baisse.
 
-En Asie ce matin, rebond porté par la tech : Tokyo gagne près de 1 pour cent.
+Côté matières premières, le Brent recule vers 88 dollars. Le bitcoin retombe vers 47 mille dollars.
 
-Côté matières premières, le pétrole continue de reculer. L'or a nettement rebondi après la Fed. L'euro est autour de 1,088 dollar. Et le bitcoin se reprend, vers 49 mille dollars selon les plateformes spécialisées.
+À l'agenda aujourd'hui : le vote sur la censure à l'Assemblée ce matin, et la date limite pour éviter la paralysie de l'administration américaine ce soir.
 
-À l'agenda aujourd'hui : l'inflation américaine de novembre à 14 heures 30, les inscriptions au chômage aux États-Unis, et les résultats de Costco après la clôture.
+Les actions à surveiller. STMicroelectronics et Soitec, en première ligne face à la panique sur l'intelligence artificielle. Capgemini, aussi exposé à l'IA. TF1 et M6, avec le projet de fusion. Nexans, après sa chute de la semaine. Et les banques, sensibles aux craintes sur les taux.
 
-Les actions à surveiller. STMicroelectronics et Soitec, dans le sillage de Broadcom. Nexans, après sa chute de 20 pour cent. Safran, en forme hier. Medincell, après des royalties en hausse de 68 pour cent mais un chiffre d'affaires en baisse. Et les banques, après la hausse des taux de la Fed.
-
-L'essentiel à retenir ce matin : la Fed a relevé ses taux et en prévoit deux autres en 2027. Broadcom et Nvidia redonnent de l'air à la tech. Et le gouvernement Lecornu affronte deux motions de censure demain. Bonne journée Raphaël.
+L'essentiel à retenir ce matin : Wall Street a plongé de 3 pour cent, le Dow Jones est retombé sous les 50 mille points, et l'Asie suit. Le gouvernement Lecornu devrait survivre ce matin à la censure grâce au RN. Bonne journée Raphaël.
