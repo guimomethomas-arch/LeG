@@ -1,23 +1,19 @@
-Bonjour Raphaël, nous sommes le vendredi 11 décembre 2026.
+Bonjour Raphaël, nous sommes le samedi 12 décembre 2026.
 
-La météo d'abord. À Dijon, la douceur se maintient : entre 8 et 10 degrés aujourd'hui. Le ciel, d'abord dégagé, se couvrira au fil de la journée, avec un peu de bruine en fin d'après-midi. Le vent de nord-ouest soufflera modérément, avec des rafales autour de 35 kilomètres heure.
+La météo d'abord. À Dijon, la journée commence dans la brume, autour de 2 degrés, avant de belles éclaircies en matinée. L'après-midi, le ciel se couvrira, avec 4 à 5 degrés au maximum. Le vent restera faible. Demain dimanche, retour des gelées le matin.
 
-En France, c'est le jour de vérité pour le gouvernement Lecornu. Les deux motions de censure de la gauche contre le budget de la Sécurité sociale sont débattues ce matin à 9 heures. Mais le Rassemblement national a annoncé qu'il ne les voterait pas, après avoir obtenu l'indexation des pensions de retraite : le gouvernement devrait donc tenir. Le RN met toutefois la pression sur le budget de l'État, en exigeant le retrait du plafonnement de l'abattement fiscal des retraités. Et le Premier ministre pourrait dégainer un nouveau 49.3 dès aujourd'hui. Par ailleurs, à son procès à Paris, Vincent Bolloré a nié avoir corrompu le président togolais.
+En France, le gouvernement Lecornu a tenu. Hier matin, l'Assemblée a rejeté les deux motions de censure de la gauche sur le budget de la Sécurité sociale. Celle des Insoumis, des écologistes et des communistes n'a obtenu que 125 voix, et celle des socialistes 172, loin des 288 nécessaires. Le Rassemblement national ne les a pas votées. Dans la foulée, Sébastien Lecornu a engagé un nouveau 49.3, cette fois sur les recettes de la Sécurité sociale. Mais le RN prévient qu'il n'est pas encore décidé pour le budget de l'État.
 
-À l'international, le Parlement israélien devait approuver le gouvernement de Gadi Eisenkot, ce qui mettrait fin à l'ère Netanyahu. Aux États-Unis, la Chambre des représentants a voté le financement de l'administration jusqu'en mars ; le Sénat doit suivre avant ce soir pour éviter une paralysie. Et l'Union européenne s'est accordée sur la création de l'euro numérique.
+À l'international, Israël a changé de Premier ministre : Gadi Eisenkot a été investi par la Knesset, par 58 voix contre 50, ce qui met fin à l'ère Netanyahu. Donald Trump l'a félicité et invité à la Maison Blanche. Aux États-Unis, la Chambre des représentants a voté de justesse pour mettre fin à la guerre contre l'Iran, et le Sénat a avancé un texte pour éviter la paralysie de l'administration.
 
-Place aux marchés, avec une journée noire hier. L'inflation américaine est sortie conforme aux attentes, à 3,7 pour cent sur un an. Mais les marchés ont pris peur après les projections de la Fed, qui annoncent deux hausses de taux en 2027. Puis la société Nscale a mis en pause un grand projet de centre de données pour l'intelligence artificielle, faute de financement.
+Place au bilan de la semaine boursière, une semaine difficile. Paris a reculé de 1,4 pour cent, à 8 230 points, avec une baisse de 0,4 pour cent vendredi. TotalEnergies a signé la pire performance vendredi, plombé par la chute du pétrole.
 
-Résultat, Wall Street a plongé d'environ 3 pour cent. Le Dow Jones a chuté de plus de 1 500 points, soit 3,1 pour cent, à 49 149 points, repassant sous la barre des 50 mille. Le S&P 500 a perdu 2,9 pour cent, à 7 047 points, et le Nasdaq 3 pour cent, à 23 334 points. Nvidia a reculé de 5 et demi pour cent. Donald Trump accuse la Fed de tuer le marché.
+À Wall Street, la semaine a été marquée par la hausse des taux de la Fed mercredi, et surtout par le plongeon de jeudi, d'environ 3 pour cent, sur fond de craintes autour du financement de l'intelligence artificielle. Vendredi, le Nasdaq a rebondi de 1,1 pour cent et le S&P 500 de 0,3 pour cent, à 7 066 points. Le Dow Jones a encore cédé 0,3 pour cent, à 48 994 points. Sur la semaine, le S&P 500 perd 3,2 pour cent et le Dow Jones 3,5 pour cent. Nvidia a effacé tous ses gains depuis le retour de Jensen Huang à sa tête, fin novembre.
 
-Paris avait déjà souffert : le CAC 40 a perdu 1,4 pour cent, à 8 261 points. L'action M6 s'est envolée à l'ouverture sur des informations de fusion avec TF1, avant de revenir à l'équilibre.
+Côté matières premières, le pétrole s'est effondré vendredi : le Brent a perdu plus de 5 pour cent, vers 85 dollars, son plus bas depuis août. L'arrivée d'Eisenkot ravive l'espoir d'un apaisement avec l'Iran. L'or se tient vers 3 750 dollars. Le bitcoin reste fragile, autour de 47 mille dollars.
 
-En Asie ce matin, c'est la débâcle : Tokyo et Séoul chutent de 3 à 4 et demi pour cent, Taïwan de près de 5 pour cent. Les contrats à terme européens sont aussi orientés en baisse.
+Pour la semaine prochaine, les marchés digéreront le message de la Fed, qui prévoit deux nouvelles hausses de taux en 2027, et surveilleront la suite du feuilleton budgétaire à Paris.
 
-Côté matières premières, le Brent recule vers 88 dollars. Le bitcoin retombe vers 47 mille dollars.
+Les actions à surveiller. TotalEnergies, après la chute du pétrole. Aravel Group, l'ex Air France-KLM, dont les volumes ont été hors norme vendredi et qui reste sensible au prix du pétrole. Nvidia, revenue à la case départ. STMicroelectronics et Soitec, toujours sensibles aux doutes sur l'intelligence artificielle. Et les banques, avec des taux américains qui restent élevés.
 
-À l'agenda aujourd'hui : le vote sur la censure à l'Assemblée ce matin, et la date limite pour éviter la paralysie de l'administration américaine ce soir.
-
-Les actions à surveiller. STMicroelectronics et Soitec, en première ligne face à la panique sur l'intelligence artificielle. Capgemini, aussi exposé à l'IA. TF1 et M6, avec le projet de fusion. Nexans, après sa chute de la semaine. Et les banques, sensibles aux craintes sur les taux.
-
-L'essentiel à retenir ce matin : Wall Street a plongé de 3 pour cent, le Dow Jones est retombé sous les 50 mille points, et l'Asie suit. Le gouvernement Lecornu devrait survivre ce matin à la censure grâce au RN. Bonne journée Raphaël.
+L'essentiel à retenir ce matin : le gouvernement Lecornu a survécu à la censure. Gadi Eisenkot a remplacé Netanyahu en Israël. Le CAC 40 a perdu 1,4 pour cent sur la semaine, et le pétrole est tombé à son plus bas depuis août. Bonne journée Raphaël.
